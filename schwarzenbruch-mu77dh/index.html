@@ -7,7 +7,7 @@
 <title>gastaro für Restaurant Schwarzenbruch</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500;1,6..96,600&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500;1,6..96,600&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   /* gastaro */
@@ -494,104 +494,38 @@ h1,h2,h3{margin:0;font-weight:700}
 .gast .bx{grid-row:auto!important;grid-column:auto!important;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
 @media (max-width:860px){.ba2{grid-template-columns:1fr}.ba2 .before{max-width:280px;margin:0 auto}.voice,.gast{grid-template-columns:1fr}}
 
-/* ===== CI Restaurant Schwarzenbruch: Weiß, Schwarz, Gold #E1B311, Bodoni Moda kursiv + Noto Sans ===== */
-:root{
-  --tinte:#111;--tinte2:#fff;--kalk:#333;--weiss:#000;--salbei:#555;--limette:#000;--gold:#E1B311;--goldd:#9A7A08;
-  --mute:rgba(0,0,0,.62);--mute2:rgba(0,0,0,.45);--hair:rgba(0,0,0,.1);
-  --g:"Noto Sans",ui-sans-serif,system-ui,sans-serif;
-  --bg:#fff;
-  --display:"Bodoni Moda",Georgia,serif;--body:"Bodoni Moda",Georgia,serif;--script:"Bodoni Moda",Georgia,serif;
-  --olive:#E1B311;--sand:#E1B311;--ink:#111;--rust:#111;--line:#E6E6E6;--cream:#fff;
-  color-scheme:light;
-}
-html,body{background:#fff;color:#333}
-.g{background:#fff}
-.g:nth-of-type(even){background:#F6F6F6}
-.glow{display:none}
-.gh,.hero h1,.stepbox h3,.thanks .gh{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.015em;line-height:1.02;color:#000}
-.gh{font-size:clamp(40px,6.2vw,88px)}
-.gh.m{font-size:clamp(36px,4.8vw,66px)}
-.hero h1{font-size:clamp(58px,8vw,120px);line-height:.98}
-.gs{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0;color:#444;line-height:1.2}
-.gt{color:#555;font-weight:400}
-/* goldene Linie unter zentrierten Headlines, wie die Akzente der Webseite */
-.center .gh::after,.thanks .gh::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin:26px auto 0}
-.letter .gh::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:22px}
-/* Header */
-.hdr.s{background:rgba(255,255,255,.92);border-bottom:1px solid #e6e6e6}
-.wm{color:#000;font-family:"Outfit",sans-serif;font-size:22px}
-.for{color:#555}
-.for img{background:#fff;border:1px solid #eee;object-fit:contain}
-/* Buttons wie "Jetzt reservieren!" */
-.cta{background:#000;color:#fff;border-radius:3px;font:600 17px var(--g);letter-spacing:0}
-.cta:hover{box-shadow:0 0 0 2px var(--gold);background:#000}
-.hero .ghost{color:#000;border-bottom:1px solid var(--gold)}
-.hero .for2{color:#666}.hero .for2 b{color:#000}
-.hero .for2 img{background:#fff;border:1px solid #eee;object-fit:contain}
-/* Bilder und Karten */
-.reel{border-radius:6px!important;box-shadow:0 30px 60px rgba(0,0,0,.18);border:0}
-.reel:hover{box-shadow:0 40px 80px rgba(0,0,0,.25),0 0 0 2px var(--gold)}
-.reel .kind{color:var(--gold)}
+/* gastaro-Rahmen bleibt. Gezielt CI Restaurant Schwarzenbruch: Bodoni Moda kursiv, Schwarz/Weiß, Gold #E1B311 */
+:root{--olive:#E1B311;--sand:#E1B311;--ink:#111;--rust:#111;--line:#E6E6E6;--cream:#fff;--gold:#E1B311;
+  --display:"Bodoni Moda",Georgia,serif;--body:"Bodoni Moda",Georgia,serif;--script:"Bodoni Moda",Georgia,serif}
+/* Betrieb: Wappen, Name und Zeile in Kundenschrift */
+.geid b{font-family:"Bodoni Moda",Georgia,serif!important;font-weight:600!important;letter-spacing:0}
+.geid span{font-style:italic;color:var(--gold)}
+.geid img,.for img,.hero .for2 img{background:#fff!important;object-fit:contain}
+.strip img.line{object-fit:contain;background:#fff;padding:14px}
+/* Reels: Titel in Kundenschrift */
 .reel .rl{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:0}
-.ex{background:rgba(0,0,0,.55);color:#fff;border-color:rgba(255,255,255,.2)}
-.ex.real{background:#fff;color:#000}
-.house{border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.15)}
-.strip img{border-radius:6px}
-.strip img.line{object-fit:contain;background:#fff;border:1px solid #e6e6e6;padding:14px}
-.facts{border-top:1px solid #e6e6e6}
-.facts b{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:600;color:#000}
-.facts span{color:#666}
-.geid span{color:#9A7A08}
-.geid img{background:#fff!important;object-fit:contain}
-.glass{background:#fff;border:1px solid #e6e6e6;box-shadow:0 20px 50px rgba(0,0,0,.06);backdrop-filter:none;-webkit-backdrop-filter:none}
-.srcline,.tap-hint{color:#888}
-/* Zahlen */
-.bx{border-radius:6px}
-.bx.dark{background:#000;border:0}
-.bx.dark::before{background:repeating-linear-gradient(135deg,rgba(225,179,17,.16) 0 1px,transparent 1px 9px)}
-.bx.dark .big{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;color:#fff}
-.bx.dark p{color:rgba(255,255,255,.72)}
-.bx.dark .pill{background:var(--gold);color:#000}
-.bx.light{background:#fff;border:1px solid #e6e6e6}
-.bx.white{background:#fff;border:1px solid #e6e6e6}
-.bx .mid,.bx .sm{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;color:#000}
-.spark i{background:var(--gold)!important}
-/* Shooting, Ablauf */
-.track figure{border-radius:6px;border:0}
-.steps button{background:#fff;border:1px solid #e0e0e0;color:#333;border-radius:3px}
-.steps button[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
-.stepbox{border-radius:6px}
-.stepbox p{color:#555}
-.effort{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:500;color:#000}
-.contact{color:#555}.contact a{border-bottom:1px solid var(--gold)}
-.foot{color:#888}.foot .legal{border-top:1px solid #e6e6e6}.foot .legal b{color:#555}
-.thanks .wm-k{display:block;margin:0 auto 34px;width:min(380px,70vw)}
-/* Karte */
-.kpanel{box-shadow:0 30px 60px rgba(0,0,0,.08)!important;border:1px solid #e6e6e6!important;border-radius:6px!important}
-.ktabs button{border-radius:3px}
-.cf-cta{background:#000!important;color:#fff!important;border-radius:3px!important}
-.cta,.cta.sm{box-shadow:none}
-.bx .big::after{background:var(--gold);box-shadow:0 0 0 6px rgba(225,179,17,.2)}
-.bx.light.wide .mid{font-size:clamp(26px,2.6vw,36px);line-height:1.1}
-.ktabs button[aria-selected="true"]{background:#000!important;color:#fff!important;border-color:#000!important}
-.kpanel .sig{font-style:italic;font-size:30px}
+/* Karussell im Stil der Karte */
 .cf-body h3{font-style:italic;text-transform:none;letter-spacing:0;font-size:30px;font-weight:600}
 .cf-body .l2{font-size:17px;font-style:italic;line-height:1.3;max-width:250px;color:#fff;font-weight:500}
 .cf-body .bar2{background:var(--gold)}
-.miss{background:#fff!important;border-color:#e6e6e6!important}
-.bento .bx.wide .mid{font-size:30px!important;line-height:1.1!important;display:block;max-width:230px}
-.ktabs button{border-radius:3px!important}
+.cf-cta{background:#000!important;color:#fff!important;border-radius:3px!important;font-family:"Noto Sans",sans-serif!important;letter-spacing:.08em!important}
+.cf-label span{font-style:italic}
+/* Speisekarte wie die Winterkarte: Weiß, Schwarz, Gold */
+.kpanel{border-radius:8px!important}
+.kpanel h3{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:600}
+.kpanel .sub,.dish i{font-family:"Noto Sans",sans-serif}
+.kpanel .sig{font-style:italic;font-size:30px;color:#9A7A08}
+.ktabs button{font-family:"Bodoni Moda",Georgia,serif;font-style:italic}
+.ktabs button[aria-selected="true"]{background:#000!important;color:#fff!important;border-color:#000!important}
+/* Wortmarke des Restaurants im Abschluss */
+.thanks .wm-k{display:block;margin:0 auto 34px;width:min(340px,66vw);filter:invert(1);opacity:.92}
 @media (max-width:760px){
-  .letter .wrap{grid-template-columns:1fr;gap:36px}
-  .geid b{font-size:30px!important;line-height:1.05}
-  .geid span{font-size:14px}
-  .letter .gh.m{font-size:40px}
-  .letter .gt{max-width:100%}
+  .geid b{font-size:30px!important}
   .reel .rl{font-size:14px!important;left:12px!important;bottom:12px!important}
   .reel .kind{left:12px!important;bottom:auto!important;top:46px;font-size:11px}
   .spark{gap:3px!important}.spark s{font-size:9px!important}
-  .bento .bx.wide .mid{max-width:none}
 }
+.bento .bx.wide .mid{font-size:34px!important;line-height:1.08!important;display:block;max-width:250px}
 
 </style>
 </head>
@@ -610,9 +544,9 @@ html,body{background:#fff;color:#333}
   <div class="glow" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hin" id="heroTxt">
-      <h1><span class="mask"><span>Sie kochen.</span></span><span class="mask"><span>Wir filmen.</span></span></h1>
+      <h1><span class="mask"><span>Sie kochen.</span></span><span class="mask"><span>wir filmen.</span></span></h1>
       <div class="right">
-        <p class="gs rv">Fotos und Reels für das Schwarzenbruch. Wir drehen bei Ihnen im Gutshaus, Sie kochen ganz normal weiter.</p>
+        <p class="gs rv">fotos und reels für das schwarzenbruch. wir drehen bei Ihnen im gutshaus, Sie kochen ganz normal weiter.</p>
         <div class="for2 rv"><img src="img2/logo.png" alt="Logo Restaurant Schwarzenbruch"><div><b>Für das Restaurant Schwarzenbruch</b>Ein Vorschlag von gastaro, Content-Agentur für die Gastronomie</div></div>
         <div class="ctas rv"><a class="cta" href="https://calendly.com/kontakt-gastaro/30min" target="_blank" rel="noopener">Kostenloses Kennenlernen <span aria-hidden="true">→</span></a><a class="ghost" href="#karte-sec">Ihre Karte ansehen</a></div>
       </div>
@@ -626,8 +560,8 @@ html,body{background:#fff;color:#333}
     <div class="house rv"><img src="img2/b0.jpg" alt="Restaurant Schwarzenbruch"><span class="ex real">Ihr Gutshaus</span></div>
     <div class="rv">
       <div class="geid"><img src="img2/logo.png" alt="Logo Restaurant Schwarzenbruch"><div><b>Restaurant Schwarzenbruch</b><span>Ein Gutshaus in Stolberg · Familie van Zijp</span></div></div>
-      <h2 class="gh m">Ein Haus mit Geschichte.</h2>
-      <p class="gs">Klassische Küche, neu inszeniert.</p>
+      <h2 class="gh m">ein haus mit geschichte.</h2>
+      <p class="gs">klassische küche, neu inszeniert.</p>
       <p class="gt">Seit rund 80 Jahren ein Ort für Begegnung und Genuss, seit Dezember 2025 unter der Leitung von Familie van Zijp. Gekocht wird mit Erfahrung aus der Sterne-Gastronomie und dem Quellenhof: Gans aus dem Stamm-Repertoire, Hirschrücken mit Lebkuchen-Thymian-Kruste, Ochsenbacke im eigenen Saft. Genau das gehört gezeigt.</p>
       <div class="strip"><img src="img2/b1.jpg" alt="Innenhof des Gutshauses"><img class="line" src="img2/linie-teller.png" alt=""><img class="line" src="img2/linie-wein.png" alt=""></div>
       <div class="facts"><div><b>120</b><span>Gäste bei Feiern im Gutshaus</span></div><div><b>80</b><span>Jahre Gastlichkeit unter diesem Dach</span></div></div>
@@ -637,11 +571,11 @@ html,body{background:#fff;color:#333}
 
 <section class="sec g" id="warum">
   <div class="wrap">
-    <div class="center rv"><h2 class="gh">Instagram ist das neue Impressum.</h2><p class="gs">Wer Sie nicht kennt, schaut zuerst aufs Profil.</p></div>
+    <div class="center rv"><h2 class="gh">instagram ist das neue impressum.</h2><p class="gs">wer Sie nicht kennt, schaut zuerst aufs profil.</p></div>
     <div class="story-sec" style="margin-top:64px">
     <div class="rv">
-      <h3 class="gh m" style="font-size:clamp(34px,4.2vw,58px)">Jede Generation sucht woanders.</h3>
-      <p class="gs">Und überall zählen Bilder.</p>
+      <h3 class="gh m" style="font-size:clamp(34px,4.2vw,58px)">jede generation sucht woanders.</h3>
+      <p class="gs">und überall zählen bilder.</p>
       <p class="gt">Junge Gäste suchen auf TikTok und Instagram, Familien und Stammgäste über Facebook und Google. Tippen Sie die Story an.</p>
     </div>
     <div class="rv">
@@ -678,7 +612,7 @@ html,body{background:#fff;color:#333}
 
 <section class="sec g" id="karte-sec">
   <div class="wrap">
-    <div class="center rv"><h2 class="gh">Was hier gekocht wird, gehört in den Feed.</h2><p class="gs">Bekannt und beliebt, nur im Schwarzenbruch.</p></div>
+    <div class="center rv"><h2 class="gh">was hier gekocht wird, gehört in den feed.</h2><p class="gs">bekannt und beliebt, nur im schwarzenbruch.</p></div>
     <div class="cf" id="cf" aria-roledescription="Karussell" aria-label="Gerichte aus der Karte">
       <div class="cf-amb"><img id="cf-amb" src="../_medien/fine/b2.jpg" alt=""></div>
       <div class="cf-inner">
@@ -697,7 +631,7 @@ html,body{background:#fff;color:#333}
 </section>
 
 <section class="sec g" id="shooting">
-  <div class="wrap center rv"><h2 class="gh">Ein Termin. Content für Wochen.</h2><p class="gs">Wir kommen ins Gutshaus, Sie kochen ganz normal weiter.</p></div>
+  <div class="wrap center rv"><h2 class="gh">ein termin. content für wochen.</h2><p class="gs">wir kommen ins gutshaus, Sie kochen ganz normal weiter.</p></div>
   <div class="marquee" aria-label="Beispiele aus einem Shooting">
     <div class="track" id="track"><figure><video src="../_medien/allg/wein.mp4" poster="../_medien/allg/wein.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>Reel · Beispiel</figcaption></figure><figure class="w"><img src="img2/b1.jpg" alt=""><figcaption>Foto · Ihr Gutshaus</figcaption></figure><figure><video src="../_medien/allg/gedeck.mp4" poster="../_medien/allg/gedeck.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>Reel · Beispiel</figcaption></figure><figure class="w"><img src="../_medien/fine/b1.jpg" alt=""><figcaption>Foto · Beispiel</figcaption></figure><figure><video src="../_medien/allg/service.mp4" poster="../_medien/allg/service.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>Reel · Beispiel</figcaption></figure><figure class="w"><img src="../_medien/fine/b2.jpg" alt=""><figcaption>Foto · Beispiel</figcaption></figure><figure><video src="../_medien/allg/raum.mp4" poster="../_medien/allg/raum.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>Reel · Beispiel</figcaption></figure><figure class="w"><img src="../_medien/fine/b3.jpg" alt=""><figcaption>Foto · Beispiel</figcaption></figure><figure><video src="../_medien/allg/essen.mp4" poster="../_medien/allg/essen.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>Reel · Beispiel</figcaption></figure><figure class="w"><img src="../_medien/fine/b4.jpg" alt=""><figcaption>Foto · Beispiel</figcaption></figure><figure><video src="../_medien/allg/wein.mp4" poster="../_medien/allg/wein.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>Reel · Beispiel</figcaption></figure><figure class="w"><img src="../_medien/fine/b5.jpg" alt=""><figcaption>Foto · Beispiel</figcaption></figure></div>
   </div>
@@ -709,18 +643,18 @@ html,body{background:#fff;color:#333}
 
 <section class="sec g" id="ablauf">
   <div class="wrap">
-    <div class="center rv"><h2 class="gh">So arbeiten wir.</h2><p class="gs">Sie kochen. Wir filmen. Sie geben frei. Wir posten.</p></div>
+    <div class="center rv"><h2 class="gh">so arbeiten wir.</h2><p class="gs">Sie kochen. wir filmen. Sie geben frei. wir posten.</p></div>
     <div class="steps rv" id="steps" role="group" aria-label="Ablauf"></div>
     <div class="stepbox glass rv"><div class="body"><h3 id="sh"></h3><p id="sp"></p></div></div>
-    <p class="effort rv">Ihr Aufwand: ein Termin.</p>
+    <p class="effort rv">Ihr aufwand: ein termin.</p>
   </div>
 </section>
 
 <section class="thanks g" id="danke">
   <div class="wrap rv">
     <img class="wm-k" src="img2/wortmarke.png" alt="Restaurant Schwarzenbruch, Familie van Zijp">
-    <h2 class="gh">Danke fürs Anschauen.</h2>
-    <p class="gs">Lernen wir uns kennen.</p>
+    <h2 class="gh">danke fürs anschauen.</h2>
+    <p class="gs">lernen wir uns kennen.</p>
     <p class="gt" style="margin-left:auto;margin-right:auto">Ein kostenloses Erstgespräch, 30 Minuten, per Telefon oder Video. Wir hören zu, was Sie mit dem Schwarzenbruch vorhaben, und zeigen, wie wir Ihre Küche zeigen würden.</p>
     <a class="cta" href="https://calendly.com/kontakt-gastaro/30min" target="_blank" rel="noopener">Kostenloses Kennenlernen <span aria-hidden="true">→</span></a>
     <div class="contact"><span>Emil · gastaro</span><a href="mailto:kontakt@gastaro.de">kontakt@gastaro.de</a><a href="https://gastaro.de" target="_blank" rel="noopener">gastaro.de</a><a href="https://www.instagram.com/gastaro.de/" target="_blank" rel="noopener">Instagram @gastaro.de</a></div>
@@ -837,7 +771,7 @@ html,body{background:#fff;color:#333}
   cs.forEach(function(c){cio.observe(c)});
 
   /* Ablauf */
-  var S=[["Kennenlernen", "Kennenlernen.", "Ein Gespräch bei Ihnen im Gutshaus, gern an einem Ruhetag. Wir hören zu, was Ihnen wichtig ist.", ""], ["Planen", "Planen.", "Jeden Monat ein Plan mit Bild, Text und Datum, passend zu Karte und Saison. Sie geben ihn mit einer Nachricht frei.", ""], ["Produzieren", "Produzieren.", "Unser Team fotografiert und filmt vor Ort, während Sie ganz normal kochen. Alles kommt fertig bearbeitet zurück.", ""], ["Veröffentlichen", "Veröffentlichen.", "Wir posten Gerichte, Abende und Reels in festem Rhythmus und halten den Kanal lebendig.", ""], ["Optimieren", "Optimieren.", "Jeden Monat eine Auswertung und ein kurzes Gespräch. Was wirkt, machen wir öfter.", ""]];
+  var S=[["kennenlernen", "kennenlernen.", "Ein Gespräch bei Ihnen im Gutshaus, gern an einem Ruhetag. Wir hören zu, was Ihnen wichtig ist.", ""], ["planen", "planen.", "Jeden Monat ein Plan mit Bild, Text und Datum, passend zu Karte und Saison. Sie geben ihn mit einer Nachricht frei.", ""], ["produzieren", "produzieren.", "Unser Team fotografiert und filmt vor Ort, während Sie ganz normal kochen. Alles kommt fertig bearbeitet zurück.", ""], ["veröffentlichen", "veröffentlichen.", "Wir posten Gerichte, Abende und Reels in festem Rhythmus und halten den Kanal lebendig.", ""], ["optimieren", "optimieren.", "Jeden Monat eine Auswertung und ein kurzes Gespräch. Was wirkt, machen wir öfter.", ""]];
   var sb=document.getElementById('steps'),sh=document.getElementById('sh'),sp=document.getElementById('sp'),btns=[],sc=0,stimer;
   S.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.textContent=s[0];b.addEventListener('click',function(){step(i);clearInterval(stimer)});sb.appendChild(b);btns.push(b)});
   function step(i){sc=i;btns.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});var s=S[i];sh.textContent=s[1];sp.textContent=s[2];
